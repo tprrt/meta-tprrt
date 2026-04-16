@@ -1,0 +1,3 @@
+[b4]
+  send-series-to = meta-tprrt@lists.tupi.fr
+  prep-pre-flight-checks = disable-needs-auto-to-cc, disable-needs-checking
